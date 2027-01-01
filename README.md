@@ -1,30 +1,29 @@
-# 真封神 · 贴图重绘工作室
+# 真封神 · 怪物与 NPC 贴图重绘
 
-**给 Gemini 的任务是编辑原图并直接出图。** 每次选一张，保留游戏模型采样贴图时使用的布局（UV），只重绘表面材质。首批 83 个任务均待重绘。已有高清源画作为本轮输入，游戏截图仅供验收。
+神将与雪豹已完成。本轮只重绘场景怪物和 NPC 的材质。每次一张，收到「继续」后按任务卡末尾的下一张推进。
 
-[第一张 · 杨戬](cards/yang_f.md) ｜ [全部任务](INDEX.md) ｜ [Gemini 执行说明](GEMINI.md) ｜ [回图与验收](WORKFLOW.md)
+**[001 草精](cards/mon002_a.md)　[002 宋异人](cards/npc007_a.md)　[003 紫晶怪](cards/mon043.md)**
 
-## 在 Gemini App 开始第一张
+[全部任务](INDEX.md) · [Gemini 指令](GEMINI.md) · [回图验收](WORKFLOW.md) · [回图记录](https://github.com/Benson-Zheng/zfs-art/issues)
 
-打开上方任务卡，点原图链接下载 PNG。把图片附到 Gemini App，复制卡片里的提示词发送。如果 Gemini 已能读取此 GitHub 私库和其中的图片，也可以直接发送下面这段。
+## 发给 Gemini App
 
 ~~~text
-请读取 https://github.com/Benson-Zheng/zfs-art 的 GEMINI.md 和 cards/yang_f.md，打开 inputs/heroes/yang_f.png。现在按任务卡编辑这张原图，直接输出一张重绘后的游戏 UV 贴图。若无法读取 PNG 像素，请只告诉我需要上传哪个文件。不要用想象补图，不要写代码或总结仓库。
+请打开 https://github.com/Benson-Zheng/zfs-art 的 main 分支，按 GEMINI.md 执行。神将与坐骑已经完成，跳过旧版任务。从 cards/mon002_a.md 的草精开始，读取 inputs/monsters/mon002_a.png 原图，按任务卡直接重绘，输出一张平面 UV 贴图。我说继续时再做下一张。无法读取图片时，请只告诉我需要附上的 PNG 路径。
 ~~~
 
-切换任务时，把上文中的卡片和图片路径换成对应任务的路径。私库链接本身不授予访问权限。请勿在对话中粘贴 GitHub 令牌。
+如果 Gemini 无权读取私库或只能看到文本，请在任务卡点原图下载 PNG，将它和卡片提示词一起发送。解压仓库 ZIP 后打开 index.html，可离线选图、复制提示词和叠加对比。
 
-| 分组 | 张数 | 示例 |
-| --- | ---: | --- |
-| 神将与坐骑 | 7 | [哪吒](cards/nezha.md) · [孔宣](cards/kong.md) · [雪豹](cards/snow_leopard.md) |
-| 怪物 | 44 | [mon001_a](cards/mon001_a.md) |
-| 服饰 | 9 | [衣甲 01](cards/a_wt_m_clo_01.md) |
-| 兵器 | 3 | [武器 050](cards/a_weapon050.md) |
-| 西岐 | 12 | [城墙](cards/sn002_006_001a.md) · [地表](cards/desert_road.md) |
-| 野外 | 8 | [植被](cards/cd001_007.md) · [山石](cards/st_add_stone.md) |
+## 本轮范围
 
-## 通过 GitHub 协作
+扫描 63 张本地场景，按角色实际使用的贴图去重。涵盖 150 个怪物模型、40 个 NPC 模型，合并重叠后共 177 个模型。383 张是待重绘的贴图数，包含不同配色和首领变体。
 
-在本库 Issues 用任务 ID 建条目，标题如 [重绘] yang_f。把候选 PNG 作为附件发在对应条目，记录版本和需要修正的位置。验收后在条目写明采用的版本和主工程提交号，再关闭。避免将多轮大图提交进 Git 历史。附件也应控制访问范围。
+| 用途 | 贴图数 | 输入目录 |
+|---|---:|---|
+| 怪物专用 | 306 | [monsters](inputs/monsters) |
+| NPC 专用 | 56 | [npc](inputs/npc) |
+| 两者共用 | 21 | [shared](inputs/shared) |
 
-下载仓库 ZIP 并解压后双击 index.html，可离线选图、复制提示词和叠加对比。GitHub 网页上直接使用 [任务目录](INDEX.md)。主工程为 [zfs-remake](https://github.com/Benson-Zheng/zfs-remake)，本库只选取部分美术资源及相关处理代码。
+以本地 monster_hd 暂存场景优先，其余使用主工程 android/assets/scenes。按场景类型 1 和 0 分类，跳过类型 2 的环境物件。本轮也跳过复用神将模型的天煞·哪吒与天煞·雷震子。普通剧情 NPC 仍按场景模型处理，例如剧情杨戬使用 mon200，与召唤神将 mon301 分开。
+
+[上一版素材和神将记录](https://github.com/Benson-Zheng/zfs-art/tree/art-v1) · [游戏主工程](https://github.com/Benson-Zheng/zfs-remake)

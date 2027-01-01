@@ -1,116 +1,403 @@
-# 重绘任务目录
-每张任务卡包含原始 PNG、专属提示词和回图文件名。点击任务 ID 查看。
+# 怪物与 NPC 重绘目录
 
+[从草精开始](cards/mon002_a.md) · [宋异人](cards/npc007_a.md) · [紫晶怪](cards/mon043.md)
 
-## 神将与坐骑
+按类型检索，编号为实际重绘顺序。共享贴图只做一次。
 
-| 任务 ID | 类型 | 输入尺寸 | 原图 |
+## 怪物 · 306 张
+
+| 编号 | 任务卡 | PNG | 尺寸 |
 |---|---|---|---|
-| [yang_f](cards/yang_f.md) | 杨戬 | 1254 × 1254 | [PNG](inputs/heroes/yang_f.png) |
-| [nezha](cards/nezha.md) | 哪吒 | 1774 × 887 | [PNG](inputs/heroes/nezha.png) |
-| [lei](cards/lei.md) | 雷震子 | 1774 × 887 | [PNG](inputs/heroes/lei.png) |
-| [yuan](cards/yuan.md) | 袁洪 | 1774 × 887 | [PNG](inputs/heroes/yuan.png) |
-| [shen](cards/shen.md) | 申公豹 | 1774 × 887 | [PNG](inputs/heroes/shen.png) |
-| [kong](cards/kong.md) | 孔宣 | 1774 × 887 | [PNG](inputs/heroes/kong.png) |
-| [snow_leopard](cards/snow_leopard.md) | 雪豹坐骑 | 1254 × 1254 | [PNG](inputs/heroes/snow_leopard.png) |
+| 001 | [草精](cards/mon002_a.md) | [mon002_a](inputs/monsters/mon002_a.png) | 256×256 |
+| 003 | [紫晶怪](cards/mon043.md) | [mon043](inputs/monsters/mon043.png) | 256×256 |
+| 044 | [七彩花仙](cards/mon001_a.md) | [mon001_a](inputs/monsters/mon001_a.png) | 128×128 |
+| 045 | [花狸鼠](cards/mon044.md) | [mon044](inputs/monsters/mon044.png) | 256×256 |
+| 046 | [不忧草姬](cards/mon002_b.md) | [mon002_b](inputs/monsters/mon002_b.png) | 256×256 |
+| 047 | [紫水妖](cards/mon024_a.md) | [mon024_a](inputs/monsters/mon024_a.png) | 256×256 |
+| 048 | [蓬尾玄狐](cards/mon022_b.md) | [mon022_b](inputs/monsters/mon022_b.png) | 256×256 |
+| 049 | [朝夕草妖](cards/mon002_c.md) | [mon002_c](inputs/monsters/mon002_c.png) | 256×256 |
+| 050 | [阿灵](cards/mon025_a.md) | [mon025_a](inputs/monsters/mon025_a.png) | 256×256 |
+| 051 | [彩翼蚊](cards/mon004_a.md) | [mon004_a](inputs/monsters/mon004_a.png) | 128×128 |
+| 052 | [长尾妖鸡](cards/mon023_b.md) | [mon023_b](inputs/monsters/mon023_b.png) | 256×256 |
+| 053 | [墓冢妖火](cards/mon003_a.md) | [mon003_a](inputs/monsters/mon003_a.png) | 128×128 |
+| 054 | [九尾狐狸](cards/mon022_a.md) | [mon022_a](inputs/monsters/mon022_a.png) | 256×256 |
+| 055 | [烈炎草](cards/mon002_boss.md) | [mon002_boss](inputs/monsters/mon002_boss.png) | 256×256 |
+| 056 | [凤羽妖鸡](cards/mon023_boss.md) | [mon023_boss](inputs/monsters/mon023_boss.png) | 256×256 |
+| 057 | [水晶雉鸡](cards/mon023_a.md) | [mon023_a](inputs/monsters/mon023_a.png) | 256×256 |
+| 094 | [紫翼蚊](cards/mon004_c.md) | [mon004_c](inputs/monsters/mon004_c.png) | 128×128 |
+| 095 | [黑翰赤](cards/mon008_b.md) | [mon008_b](inputs/monsters/mon008_b.png) | 256×256 |
+| 096 | [无双沙石怪](cards/mon005_a.md) | [mon005_a](inputs/monsters/mon005_a.png) | 256×256 |
+| 097 | [玄极妖火](cards/mon003_c.md) | [mon003_c](inputs/monsters/mon003_c.png) | 128×128 |
+| 098 | [翡翠妖鸡](cards/mon023_d.md) | [mon023_d](inputs/monsters/mon023_d.png) | 256×256 |
+| 099 | [沼泥怪](cards/mon005_c.md) | [mon005_c](inputs/monsters/mon005_c.png) | 256×256 |
+| 100 | [李元霸、李兴霸等](cards/mon006_a.md) | [mon006_a](inputs/monsters/mon006_a.png) | 256×256 |
+| 101 | [妖台](cards/mon009_b.md) | [mon009_b](inputs/monsters/mon009_b.png) | 256×256 |
+| 102 | [赤环沙虫](cards/mon006_d.md) | [mon006_d](inputs/monsters/mon006_d.png) | 256×256 |
+| 103 | [术妖](cards/mon009_d.md) | [mon009_d](inputs/monsters/mon009_d.png) | 256×256 |
+| 104 | [[任务]法宝试炼者、六手佛等](cards/mon021_a2.md) | [mon021_a2](inputs/monsters/mon021_a2.png) | 256×256 |
+| 105 | [[任务]法宝试炼者、六手佛](cards/mon021_a1.md) | [mon021_a1](inputs/monsters/mon021_a1.png) | 256×256 |
+| 106 | [带子狼](cards/mon007.md) | [mon007](inputs/monsters/mon007.png) | 256×256 |
+| 107 | [白脊狼](cards/mon007_b.md) | [mon007_b](inputs/monsters/mon007_b.png) | 256×256 |
+| 108 | [九色天狐、火眼金狐](cards/mon022_d.md) | [mon022_d](inputs/monsters/mon022_d.png) | 256×256 |
+| 109 | [鬼王草](cards/mon002_boss_b.md) | [mon002_boss_b](inputs/monsters/mon002_boss_b.png) | 256×256 |
+| 110 | [雾灵雉精](cards/mon023_boss_b.md) | [mon023_boss_b](inputs/monsters/mon023_boss_b.png) | 256×256 |
+| 111 | [白翰赤](cards/mon008_a.md) | [mon008_a](inputs/monsters/mon008_a.png) | 256×256 |
+| 112 | [凤尾雉鸡](cards/mon023_c.md) | [mon023_c](inputs/monsters/mon023_c.png) | 256×256 |
+| 113 | [矿工蜍精](cards/npc050_b.md) | [npc050_b](inputs/monsters/npc050_b.png) | 256×256 |
+| 114 | [血狱妖火](cards/mon003_b.md) | [mon003_b](inputs/monsters/mon003_b.png) | 128×128 |
+| 115 | [火岩怪](cards/mon005_b.md) | [mon005_b](inputs/monsters/mon005_b.png) | 256×256 |
+| 116 | [翠岩妖](cards/mon005_d.md) | [mon005_d](inputs/monsters/mon005_d.png) | 256×256 |
+| 117 | [幽冥鬼火](cards/mon003_d.md) | [mon003_d](inputs/monsters/mon003_d.png) | 256×256 |
+| 118 | [桃夭](cards/mon001_b.md) | [mon001_b](inputs/monsters/mon001_b.png) | 128×128 |
+| 119 | [天毒](cards/mon014_b.md) | [mon014_b](inputs/monsters/mon014_b.png) | 256×256 |
+| 120 | [地狱护兽](cards/mon027_b.md) | [mon027_b](inputs/monsters/mon027_b.png) | 256×256 |
+| 121 | [鬼姬](cards/mon010_b.md) | [mon010_b](inputs/monsters/mon010_b.png) | 256×256 |
+| 122 | [李元霸、李兴霸等](cards/mon006_b.md) | [mon006_b](inputs/monsters/mon006_b.png) | 256×256 |
+| 123 | [嗜血虫](cards/mon006_c.md) | [mon006_c](inputs/monsters/mon006_c.png) | 256×256 |
+| 124 | [蛇怪](cards/mon014_c.md) | [mon014_c](inputs/monsters/mon014_c.png) | 256×256 |
+| 125 | [花魔](cards/mon001_d.md) | [mon001_d](inputs/monsters/mon001_d.png) | 128×128 |
+| 126 | [沙石老怪](cards/mon005_boss.md) | [mon005_boss](inputs/monsters/mon005_boss.png) | 256×256 |
+| 127 | [妖狐灵灵](cards/mon022_boss.md) | [mon022_boss](inputs/monsters/mon022_boss.png) | 256×256 |
+| 128 | [黑岩老妖](cards/mon005_boss_b.md) | [mon005_boss_b](inputs/monsters/mon005_boss_b.png) | 256×256 |
+| 129 | [刽子手](cards/mon063.md) | [mon063](inputs/monsters/mon063.png) | 256×256 |
+| 130 | [大刀手](cards/mon066.md) | [mon066](inputs/monsters/mon066.png) | 256×256 |
+| 131 | [攒箭手](cards/mon067.md) | [mon067](inputs/monsters/mon067.png) | 256×256 |
+| 132 | [长箭手](cards/mon064_a.md) | [mon064_a](inputs/monsters/mon064_a.png) | 256×256 |
+| 133 | [长箭手](cards/mon064_b.md) | [mon064_b](inputs/monsters/mon064_b.png) | 128×128 |
+| 134 | [鬼道](cards/mon009_a.md) | [mon009_a](inputs/monsters/mon009_a.png) | 256×256 |
+| 135 | [孙子羽、家将等](cards/mon065a.md) | [mon065a](inputs/monsters/mon065a.png) | 256×256 |
+| 136 | [甲骨怪](cards/mon026_a.md) | [mon026_a](inputs/monsters/mon026_a.png) | 256×256 |
+| 137 | [家将、梅德等](cards/mon062.md) | [mon062](inputs/monsters/mon062.png) | 256×256 |
+| 138 | [墨节沙虫](cards/mon006_e.md) | [mon006_e](inputs/monsters/mon006_e.png) | 256×256 |
+| 139 | [青藤妖虫](cards/mon006_f.md) | [mon006_f](inputs/monsters/mon006_f.png) | 256×256 |
+| 140 | [石林护兽](cards/mon027.md) | [mon027](inputs/monsters/mon027.png) | 256×256 |
+| 141 | [幻姬](cards/mon010.md) | [mon010](inputs/monsters/mon010.png) | 256×256 |
+| 142 | [伏地魔](cards/mon026_b.md) | [mon026_b](inputs/monsters/mon026_b.png) | 256×256 |
+| 143 | [魔道](cards/mon009_c.md) | [mon009_c](inputs/monsters/mon009_c.png) | 256×256 |
+| 144 | [不给力、红晶护卫](cards/mon020_a.md) | [mon020_a](inputs/monsters/mon020_a.png) | 256×256 |
+| 145 | [[任务]二郎、小二郎](cards/mon011_a.md) | [mon011_a](inputs/monsters/mon011_a.png) | 256×256 |
+| 146 | [髑兽](cards/mon012_b.md) | [mon012_b](inputs/monsters/mon012_b.png) | 256×256 |
+| 147 | [尸兽](cards/mon012_c.md) | [mon012_c](inputs/monsters/mon012_c.png) | 256×256 |
+| 148 | [恶郎](cards/mon011_b.md) | [mon011_b](inputs/monsters/mon011_b.png) | 256×256 |
+| 149 | [狼窟老妖](cards/mon007_boss.md) | [mon007_boss](inputs/monsters/mon007_boss.png) | 512×512 |
+| 150 | [血池鬼道](cards/mon009_boss.md) | [mon009_boss](inputs/monsters/mon009_boss.png) | 256×256 |
+| 151 | [逆道天师](cards/mon009_boss_b.md) | [mon009_boss_b](inputs/monsters/mon009_boss_b.png) | 256×256 |
+| 152 | [方弼、方相](cards/mon059_a.md) | [mon059_a](inputs/monsters/mon059_a.png) | 128×128 |
+| 153 | [方弼、方相](cards/mon059_b.md) | [mon059_b](inputs/monsters/mon059_b.png) | 128×128 |
+| 154 | [方弼、方相](cards/mon059_c.md) | [mon059_c](inputs/monsters/mon059_c.png) | 128×128 |
+| 155 | [晁田、晁雷](cards/mon061_a2.md) | [mon061_a2](inputs/monsters/mon061_a2.png) | 256×256 |
+| 156 | [魔狼王](cards/mon007_boss_b.md) | [mon007_boss_b](inputs/monsters/mon007_boss_b.png) | 256×256 |
+| 157 | [[任务]玄鸡](cards/mon008_c.md) | [mon008_c](inputs/monsters/mon008_c.png) | 256×256 |
+| 158 | [[任务]玉妖](cards/mon024_b.md) | [mon024_b](inputs/monsters/mon024_b.png) | 256×256 |
+| 159 | [苏全忠](cards/mon058_a.md) | [mon058_a](inputs/monsters/mon058_a.png) | 128×128 |
+| 160 | [苏全忠](cards/mon058_b.md) | [mon058_b](inputs/monsters/mon058_b.png) | 128×128 |
+| 161 | [苏全忠](cards/mon058_c.md) | [mon058_c](inputs/monsters/mon058_c.png) | 128×128 |
+| 162 | [苏全忠](cards/mon058_d.md) | [mon058_d](inputs/monsters/mon058_d.png) | 128×128 |
+| 163 | [方相](cards/mon059_dd.md) | [mon059_dd](inputs/monsters/mon059_dd.png) | 128×128 |
+| 164 | [崇应彪](cards/mon060_a.md) | [mon060_a](inputs/monsters/mon060_a.png) | 128×128 |
+| 165 | [崇应彪](cards/mon060_b.md) | [mon060_b](inputs/monsters/mon060_b.png) | 128×128 |
+| 166 | [崇应彪](cards/mon060_c.md) | [mon060_c](inputs/monsters/mon060_c.png) | 128×128 |
+| 167 | [崇应彪](cards/mon060_d.md) | [mon060_d](inputs/monsters/mon060_d.png) | 128×128 |
+| 168 | [晁田](cards/mon061_a1.md) | [mon061_a1](inputs/monsters/mon061_a1.png) | 256×256 |
+| 169 | [晁雷](cards/mon061_b1.md) | [mon061_b1](inputs/monsters/mon061_b1.png) | 256×256 |
+| 170 | [独兽](cards/mon012_a.md) | [mon012_a](inputs/monsters/mon012_a.png) | 256×256 |
+| 171 | [烽骑](cards/mon015_b.md) | [mon015_b](inputs/monsters/mon015_b.png) | 256×256 |
+| 172 | [凶兽、极·凶兽](cards/mon012_d.md) | [mon012_d](inputs/monsters/mon012_d.png) | 256×256 |
+| 173 | [骸骨骑兵](cards/mon015_d.md) | [mon015_d](inputs/monsters/mon015_d.png) | 256×256 |
+| 174 | [幻灭妖姬](cards/mon010_boss.md) | [mon010_boss](inputs/monsters/mon010_boss.png) | 256×256 |
+| 175 | [护兽统领](cards/mon027_boss.md) | [mon027_boss](inputs/monsters/mon027_boss.png) | 256×256 |
+| 176 | [幻灵魔姬](cards/mon010_boss_b.md) | [mon010_boss_b](inputs/monsters/mon010_boss_b.png) | 256×256 |
+| 177 | [妖洞护兽](cards/mon027_boss_b.md) | [mon027_boss_b](inputs/monsters/mon027_boss_b.png) | 256×256 |
+| 178 | [苏护](cards/mon057_a.md) | [mon057_a](inputs/monsters/mon057_a.png) | 256×256 |
+| 179 | [苏护](cards/mon057_b.md) | [mon057_b](inputs/monsters/mon057_b.png) | 256×256 |
+| 180 | [崇侯虎](cards/mon068_a.md) | [mon068_a](inputs/monsters/mon068_a.png) | 256×256 |
+| 181 | [崇侯虎](cards/mon068_b.md) | [mon068_b](inputs/monsters/mon068_b.png) | 128×128 |
+| 182 | [朋蛇](cards/mon014_a.md) | [mon014_a](inputs/monsters/mon014_a.png) | 256×256 |
+| 183 | [极·蛇魔、蛇魔](cards/mon014_d.md) | [mon014_d](inputs/monsters/mon014_d.png) | 256×256 |
+| 184 | [妖佛、极·妖佛](cards/mon021_a3.md) | [mon021_a3](inputs/monsters/mon021_a3.png) | 256×256 |
+| 185 | [[任务]妖狐](cards/mon022_c.md) | [mon022_c](inputs/monsters/mon022_c.png) | 256×256 |
+| 186 | [[任务]石灵](cards/mon037_c.md) | [mon037_c](inputs/monsters/mon037_c.png) | 256×256 |
+| 187 | [虎头人、虎头怪](cards/id91.md) | [id91](inputs/monsters/id91.png) | 128×128 |
+| 188 | [虎头人](cards/mon013.md) | [mon013](inputs/monsters/mon013.png) | 256×256 |
+| 189 | [骊野](cards/mon025_b.md) | [mon025_b](inputs/monsters/mon025_b.png) | 256×256 |
+| 190 | [虎头怪](cards/mon013_b.md) | [mon013_b](inputs/monsters/mon013_b.png) | 256×256 |
+| 191 | [磷怪](cards/mon025_d.md) | [mon025_d](inputs/monsters/mon025_d.png) | 256×256 |
+| 192 | [裂佛](cards/mon028.md) | [mon028](inputs/monsters/mon028.png) | 256×256 |
+| 193 | [黑骑](cards/mon015_a.md) | [mon015_a](inputs/monsters/mon015_a.png) | 256×256 |
+| 194 | [极·鬼骑、骷髅骑兵](cards/mon015_c.md) | [mon015_c](inputs/monsters/mon015_c.png) | 256×256 |
+| 195 | [极·血佛、血佛](cards/mon028_b.md) | [mon028_b](inputs/monsters/mon028_b.png) | 256×256 |
+| 196 | [蓝瑙护卫、行大运等](cards/mon017_a.md) | [mon017_a](inputs/monsters/mon017_a.png) | 256×256 |
+| 197 | [土型孙、土行孙等](cards/mon259.md) | [mon259](inputs/monsters/mon259.png) | 256×256 |
+| 198 | [食脑怪](cards/mon031_b.md) | [mon031_b](inputs/monsters/mon031_b.png) | 256×256 |
+| 199 | [槐树精](cards/mon029_a.md) | [mon029_a](inputs/monsters/mon029_a.png) | 256×256 |
+| 200 | [腥巫灵](cards/mon037_b.md) | [mon037_b](inputs/monsters/mon037_b.png) | 256×256 |
+| 201 | [巫支祁](cards/mon016_b.md) | [mon016_b](inputs/monsters/mon016_b.png) | 256×256 |
+| 202 | [巫支魔、极·巫魔](cards/mon016_c.md) | [mon016_c](inputs/monsters/mon016_c.png) | 256×256 |
+| 203 | [极·食人魔、食人魔](cards/mon031_c.md) | [mon031_c](inputs/monsters/mon031_c.png) | 256×256 |
+| 204 | [巫灵](cards/mon037_e.md) | [mon037_e](inputs/monsters/mon037_e.png) | 256×256 |
+| 205 | [极·树精、石树精](cards/mon029_b.md) | [mon029_b](inputs/monsters/mon029_b.png) | 256×256 |
+| 206 | [巫支岐](cards/mon016_a.md) | [mon016_a](inputs/monsters/mon016_a.png) | 256×256 |
+| 207 | [气鼓](cards/mon030.md) | [mon030](inputs/monsters/mon030.png) | 256×256 |
+| 208 | [噬魄](cards/mon030_b.md) | [mon030_b](inputs/monsters/mon030_b.png) | 256×256 |
+| 209 | [绿晶护卫、金六福](cards/mon019_a.md) | [mon019_a](inputs/monsters/mon019_a.png) | 256×256 |
+| 210 | [三面佛、殷成秀等](cards/mon265_a.md) | [mon265_a](inputs/monsters/mon265_a.png) | 256×256 |
+| 211 | [三面佛、殷成秀等](cards/mon265_b.md) | [mon265_b](inputs/monsters/mon265_b.png) | 256×256 |
+| 212 | [噬魂兽](cards/mon034_b.md) | [mon034_b](inputs/monsters/mon034_b.png) | 256×256 |
+| 213 | [嗜腐兽](cards/mon038_b.md) | [mon038_b](inputs/monsters/mon038_b.png) | 256×256 |
+| 214 | [嗜血兽、极·嗜血兽](cards/mon034_c.md) | [mon034_c](inputs/monsters/mon034_c.png) | 256×256 |
+| 215 | [化石护卫](cards/mon019_b.md) | [mon019_b](inputs/monsters/mon019_b.png) | 256×256 |
+| 216 | [[任务]大鹏金翅雕](cards/mon117.md) | [mon117](inputs/monsters/mon117.png) | 256×256 |
+| 217 | [财神到、黄晶护卫](cards/mon018_a.md) | [mon018_a](inputs/monsters/mon018_a.png) | 256×256 |
+| 218 | [李奇、李气](cards/mon264.md) | [mon264](inputs/monsters/mon264.png) | 256×256 |
+| 219 | [岗岩护卫](cards/mon018_b.md) | [mon018_b](inputs/monsters/mon018_b.png) | 256×256 |
+| 220 | [帝王龙](cards/mon035_b.md) | [mon035_b](inputs/monsters/mon035_b.png) | 256×256 |
+| 221 | [漳渊龙](cards/mon039_b.md) | [mon039_b](inputs/monsters/mon039_b.png) | 256×256 |
+| 222 | [白文虎](cards/mon032_b.md) | [mon032_b](inputs/monsters/mon032_b.png) | 256×256 |
+| 223 | [浊泽旄](cards/mon040_b.md) | [mon040_b](inputs/monsters/mon040_b.png) | 256×256 |
+| 224 | [魔鬼旄](cards/mon040_c.md) | [mon040_c](inputs/monsters/mon040_c.png) | 256×256 |
+| 225 | [山魈虎](cards/mon032_c.md) | [mon032_c](inputs/monsters/mon032_c.png) | 256×256 |
+| 226 | [尸王龙](cards/mon035_c.md) | [mon035_c](inputs/monsters/mon035_c.png) | 256×256 |
+| 227 | [力士统领、红枫岛守护](cards/mon053_b.md) | [mon053_b](inputs/monsters/mon053_b.png) | 256×256 |
+| 228 | [卫护、韦护](cards/mon267.md) | [mon267](inputs/monsters/mon267.png) | 256×256 |
+| 229 | [熔浆护卫](cards/mon020_b.md) | [mon020_b](inputs/monsters/mon020_b.png) | 256×256 |
+| 230 | [迅猛兽](cards/mon034_a.md) | [mon034_a](inputs/monsters/mon034_a.png) | 256×256 |
+| 231 | [祝融旄](cards/mon040_a.md) | [mon040_a](inputs/monsters/mon040_a.png) | 256×256 |
+| 232 | [巨魔兽、极·魔兽](cards/mon034_d.md) | [mon034_d](inputs/monsters/mon034_d.png) | 256×256 |
+| 233 | [冰原巨人](cards/mon033_b.md) | [mon033_b](inputs/monsters/mon033_b.png) | 256×256 |
+| 234 | [大封尸](cards/mon041_a.md) | [mon041_a](inputs/monsters/mon041_a.png) | 256×256 |
+| 235 | [太蚀尸](cards/mon041_b.md) | [mon041_b](inputs/monsters/mon041_b.png) | 256×256 |
+| 236 | [骸骨龙](cards/mon035_a.md) | [mon035_a](inputs/monsters/mon035_a.png) | 256×256 |
+| 237 | [化骨龙、极·骨龙](cards/mon035_d.md) | [mon035_d](inputs/monsters/mon035_d.png) | 256×256 |
+| 238 | [蚩尤尸](cards/mon041_c.md) | [mon041_c](inputs/monsters/mon041_c.png) | 256×256 |
+| 239 | [融原魔将](cards/mon033_c.md) | [mon033_c](inputs/monsters/mon033_c.png) | 256×256 |
+| 240 | [巨瘴兽](cards/mon036_a.md) | [mon036_a](inputs/monsters/mon036_a.png) | 256×256 |
+| 241 | [后土伯](cards/mon042_a.md) | [mon042_a](inputs/monsters/mon042_a.png) | 256×256 |
+| 242 | [阎土魔](cards/mon042_c.md) | [mon042_c](inputs/monsters/mon042_c.png) | 256×256 |
+| 243 | [封天冰兽](cards/mon036_b.md) | [mon036_b](inputs/monsters/mon036_b.png) | 256×256 |
+| 244 | [瘟土伯](cards/mon042_b.md) | [mon042_b](inputs/monsters/mon042_b.png) | 256×256 |
+| 245 | [沼泽怪](cards/mon031_a.md) | [mon031_a](inputs/monsters/mon031_a.png) | 256×256 |
+| 246 | [风后灵](cards/mon037_a.md) | [mon037_a](inputs/monsters/mon037_a.png) | 256×256 |
+| 247 | [庚辰、神鬼等](cards/mon101_b.md) | [mon101_b](inputs/monsters/mon101_b.png) | 256×256 |
+| 248 | [庚辰、神鬼等](cards/mon101_c.md) | [mon101_c](inputs/monsters/mon101_c.png) | 128×128 |
+| 249 | [妖后、妖后王等](cards/mon103_b.md) | [mon103_b](inputs/monsters/mon103_b.png) | 256×256 |
+| 250 | [妖兽帝、魔帝等](cards/mon104_a.md) | [mon104_a](inputs/monsters/mon104_a.png) | 256×256 |
+| 251 | [妖兽帝、魔帝等](cards/mon104_c.md) | [mon104_c](inputs/monsters/mon104_c.png) | 128×128 |
+| 252 | [神鬼、神鬼王](cards/mon101_boss_ba.md) | [mon101_boss_ba](inputs/monsters/mon101_boss_ba.png) | 256×256 |
+| 253 | [妖后、妖后王](cards/mon103_boss_ba.md) | [mon103_boss_ba](inputs/monsters/mon103_boss_ba.png) | 256×256 |
+| 254 | [魔帝、魔帝王](cards/mon104_boss_bb.md) | [mon104_boss_bb](inputs/monsters/mon104_boss_bb.png) | 256×256 |
+| 255 | [庚辰](cards/mon101_a.md) | [mon101_a](inputs/monsters/mon101_a.png) | 256×256 |
+| 256 | [禺疆后](cards/mon103_a.md) | [mon103_a](inputs/monsters/mon103_a.png) | 256×256 |
+| 257 | [妖兽帝](cards/mon104_b.md) | [mon104_b](inputs/monsters/mon104_b.png) | 256×256 |
+| 258 | [地天吴](cards/mon102_a.md) | [mon102_a](inputs/monsters/mon102_a.png) | 256×256 |
+| 259 | [地天吴](cards/mon102_b.md) | [mon102_b](inputs/monsters/mon102_b.png) | 256×256 |
+| 260 | [恶蛟、虎蛟](cards/mon032_a.md) | [mon032_a](inputs/monsters/mon032_a.png) | 256×256 |
+| 261 | [太常魂](cards/mon038_a.md) | [mon038_a](inputs/monsters/mon038_a.png) | 256×256 |
+| 262 | [九凤娘娘、商兵等](cards/mob_brocade.md) | [mob_brocade](inputs/monsters/mob_brocade.png) | 512×1024 |
+| 263 | [暴走玉龙、猎手玉龙等](cards/dpgm105.md) | [dpgm105](inputs/monsters/dpgm105.png) | 256×256 |
+| 264 | [九凤娘娘、妲己等](cards/hj_f_h06_a.md) | [hj_f_h06_a](inputs/monsters/hj_f_h06_a.png) | 256×256 |
+| 265 | [魅灵妲己](cards/apgw10.md) | [apgw10](inputs/monsters/apgw10.png) | 128×128 |
+| 266 | [[任务]仙子、九天玄女等](cards/mon056_bossb.md) | [mon056_bossb](inputs/monsters/mon056_bossb.png) | 256×256 |
+| 267 | [妖仙、瀛洲岛守护](cards/mon056_b.md) | [mon056_b](inputs/monsters/mon056_b.png) | 256×256 |
+| 268 | [[任务]武神、黄金力士](cards/mon053_a.md) | [mon053_a](inputs/monsters/mon053_a.png) | 256×256 |
+| 269 | [[任务]仙子、佛龛岛守护等](cards/mon056_a.md) | [mon056_a](inputs/monsters/mon056_a.png) | 256×256 |
+| 270 | [金兵](cards/mon069_c.md) | [mon069_c](inputs/monsters/mon069_c.png) | 256×256 |
+| 271 | [木兵](cards/mon069_b.md) | [mon069_b](inputs/monsters/mon069_b.png) | 256×256 |
+| 272 | [木兵统领](cards/mon070_a.md) | [mon070_a](inputs/monsters/mon070_a.png) | 256×256 |
+| 273 | [金兵统领](cards/mon070_b.md) | [mon070_b](inputs/monsters/mon070_b.png) | 256×256 |
+| 274 | [火兵统领](cards/mon070_d.md) | [mon070_d](inputs/monsters/mon070_d.png) | 256×256 |
+| 275 | [土兵](cards/mon069_a.md) | [mon069_a](inputs/monsters/mon069_a.png) | 256×256 |
+| 276 | [土兵统领](cards/mon070.md) | [mon070](inputs/monsters/mon070.png) | 256×256 |
+| 277 | [火兵](cards/mon069_d.md) | [mon069_d](inputs/monsters/mon069_d.png) | 256×256 |
+| 278 | [水兵统领](cards/mon070_e.md) | [mon070_e](inputs/monsters/mon070_e.png) | 256×256 |
+| 279 | [水兵](cards/mon069_e.md) | [mon069_e](inputs/monsters/mon069_e.png) | 256×256 |
+| 280 | [[任务]天尊、地仙](cards/mon055_b.md) | [mon055_b](inputs/monsters/mon055_b.png) | 256×256 |
+| 281 | [绿竹怪](cards/mon033_a.md) | [mon033_a](inputs/monsters/mon033_a.png) | 256×256 |
+| 282 | [[任务]地魔、鬼仙](cards/mon054_a.md) | [mon054_a](inputs/monsters/mon054_a.png) | 256×256 |
+| 283 | [苍龙魄](cards/mon039_a.md) | [mon039_a](inputs/monsters/mon039_a.png) | 256×256 |
+| 284 | [极·刑天怪](cards/mon031_d.md) | [mon031_d](inputs/monsters/mon031_d.png) | 256×256 |
+| 285 | [暗黑妲己](cards/apgw07.md) | [apgw07](inputs/monsters/apgw07.png) | 128×128 |
+| 286 | [暴走玉龙](cards/cpgm106.md) | [cpgm106](inputs/monsters/cpgm106.png) | 256×256 |
+| 287 | [虾精](cards/mon045.md) | [mon045](inputs/monsters/mon045.png) | 256×256 |
+| 288 | [九曲黄河阵阵门、土结界石等](cards/mon072_a.md) | [mon072_a](inputs/monsters/mon072_a.png) | 256×256 |
+| 289 | [移山山臊Lv82、黑暗山臊Lv68](cards/mon502_02_a.md) | [mon502_02_a](inputs/monsters/mon502_02_a.png) | 512×512 |
+| 290 | [张节、邓忠等](cards/mon217_a1.md) | [mon217_a1](inputs/monsters/mon217_a1.png) | 128×128 |
+| 291 | [天煞·雷神、辛环](cards/mon218.md) | [mon218](inputs/monsters/mon218.png) | 256×256 |
+| 292 | [木结界石](cards/mon072_b.md) | [mon072_b](inputs/monsters/mon072_b.png) | 256×256 |
+| 293 | [金结界石](cards/mon072_c.md) | [mon072_c](inputs/monsters/mon072_c.png) | 256×256 |
+| 294 | [火结界石](cards/mon072_d.md) | [mon072_d](inputs/monsters/mon072_d.png) | 256×256 |
+| 295 | [水结界石](cards/mon072_e.md) | [mon072_e](inputs/monsters/mon072_e.png) | 256×256 |
+| 296 | [邓忠](cards/mon217_a.md) | [mon217_a](inputs/monsters/mon217_a.png) | 256×256 |
+| 297 | [张节](cards/mon217_b.md) | [mon217_b](inputs/monsters/mon217_b.png) | 256×256 |
+| 298 | [陶荣](cards/mon217_c.md) | [mon217_c](inputs/monsters/mon217_c.png) | 256×256 |
+| 299 | [海夜叉](cards/mon046.md) | [mon046](inputs/monsters/mon046.png) | 256×256 |
+| 300 | [雪妖狐Lv70](cards/mon146_04.md) | [mon146_04](inputs/monsters/mon146_04.png) | 256×256 |
+| 301 | [小龙女](cards/mon047.md) | [mon047](inputs/monsters/mon047.png) | 256×256 |
+| 302 | [疯魔山臊Lv72、通风山臊Lv80](cards/mon502_03_a.md) | [mon502_03_a](inputs/monsters/mon502_03_a.png) | 512×512 |
+| 303 | [琼霄娘娘](cards/mon238_ba.md) | [mon238_ba](inputs/monsters/mon238_ba.png) | 256×256 |
+| 304 | [碧霄娘娘](cards/mon238_ca.md) | [mon238_ca](inputs/monsters/mon238_ca.png) | 256×256 |
+| 305 | [闻仲](cards/npc026_01.md) | [npc026_01](inputs/monsters/npc026_01.png) | 256×256 |
+| 306 | [赵公明](cards/npc028_a.md) | [npc028_a](inputs/monsters/npc028_a.png) | 256×256 |
+| 307 | [火狴轩](cards/mon048_a.md) | [mon048_a](inputs/monsters/mon048_a.png) | 256×256 |
+| 308 | [玉妖狐Lv73](cards/mon146_03.md) | [mon146_03](inputs/monsters/mon146_03.png) | 256×256 |
+| 309 | [石避邪](cards/mon048_b.md) | [mon048_b](inputs/monsters/mon048_b.png) | 256×256 |
+| 310 | [风涯兽](cards/mon049_a.md) | [mon049_a](inputs/monsters/mon049_a.png) | 256×256 |
+| 311 | [嗜血山臊Lv75、驱神山臊Lv77](cards/mon502_01_a.md) | [mon502_01_a](inputs/monsters/mon502_01_a.png) | 512×512 |
+| 312 | [飞熊、黑风怪](cards/mon900-1.md) | [mon900-1](inputs/monsters/mon900-1.png) | 256×256 |
+| 313 | [飞熊、黑风怪](cards/mon900-2.md) | [mon900-2](inputs/monsters/mon900-2.png) | 256×256 |
+| 314 | [炼魂妖狐Lv75](cards/mon147_03.md) | [mon147_03](inputs/monsters/mon147_03.png) | 256×256 |
+| 315 | [五路神、秦广王等](cards/mon054_boss.md) | [mon054_boss](inputs/monsters/mon054_boss.png) | 256×256 |
+| 316 | [九天玄女、天羽神等](cards/mon056_bossa.md) | [mon056_bossa](inputs/monsters/mon056_bossa.png) | 256×256 |
+| 317 | [天煞·剑仙、木吒等](cards/mon211_b.md) | [mon211_b](inputs/monsters/mon211_b.png) | 256×256 |
+| 318 | [天煞·剑仙、金吒](cards/mon211_a.md) | [mon211_a](inputs/monsters/mon211_a.png) | 256×256 |
+| 319 | [水洮兽](cards/mon049_b.md) | [mon049_b](inputs/monsters/mon049_b.png) | 256×256 |
+| 320 | [金狮猊](cards/mon050_a.md) | [mon050_a](inputs/monsters/mon050_a.png) | 256×256 |
+| 321 | [灵妖狐Lv78](cards/mon146_02.md) | [mon146_02](inputs/monsters/mon146_02.png) | 256×256 |
+| 322 | [雷虬龙](cards/mon051_a.md) | [mon051_a](inputs/monsters/mon051_a.png) | 256×256 |
+| 323 | [玉碧貅](cards/mon050_b.md) | [mon050_b](inputs/monsters/mon050_b.png) | 256×256 |
+| 324 | [吸魂狐妖Lv80](cards/mon147_02.md) | [mon147_02](inputs/monsters/mon147_02.png) | 256×256 |
+| 325 | [天罡飞廉Lv80](cards/mon500d_01.md) | [mon500d_01](inputs/monsters/mon500d_01.png) | 256×256 |
+| 326 | [云螭龙](cards/mon051_b.md) | [mon051_b](inputs/monsters/mon051_b.png) | 256×256 |
+| 327 | [圣魂妖狐Lv83](cards/mon147_04.md) | [mon147_04](inputs/monsters/mon147_04.png) | 256×256 |
+| 328 | [灵仙](cards/mon054_b.md) | [mon054_b](inputs/monsters/mon054_b.png) | 256×256 |
+| 329 | [五行疆域守护、狴犴等](cards/mon051_boss.md) | [mon051_boss](inputs/monsters/mon051_boss.png) | 256×256 |
+| 330 | [冬神玄冥、夜叉王等](cards/mon046_boss.md) | [mon046_boss](inputs/monsters/mon046_boss.png) | 256×256 |
+| 331 | [魔仙](cards/mon055_a.md) | [mon055_a](inputs/monsters/mon055_a.png) | 256×256 |
+| 332 | [碧鳞飞廉Lv87](cards/mon500c_01.md) | [mon500c_01](inputs/monsters/mon500c_01.png) | 512×512 |
+| 333 | [小虾来、小虾米](cards/mon0005a.md) | [mon0005a](inputs/monsters/mon0005a.png) | 256×256 |
+| 334 | [小虾来、小虾米](cards/mon0005b.md) | [mon0005b](inputs/monsters/mon0005b.png) | 256×256 |
+| 335 | [黄大化、黄天化](cards/mon_npc030.md) | [mon_npc030](inputs/monsters/mon_npc030.png) | 256×256 |
+| 336 | [黄大化、黄天化](cards/mon_npc030_b.md) | [mon_npc030_b](inputs/monsters/mon_npc030_b.png) | 256×256 |
+| 337 | [杨森、阳森](cards/mon562_a.md) | [mon562_a](inputs/monsters/mon562_a.png) | 256×256 |
+| 338 | [杨森、阳森](cards/mon562_b.md) | [mon562_b](inputs/monsters/mon562_b.png) | 256×256 |
+| 339 | [高友乾](cards/mon563_a.md) | [mon563_a](inputs/monsters/mon563_a.png) | 256×256 |
+| 340 | [高友乾](cards/mon563_b.md) | [mon563_b](inputs/monsters/mon563_b.png) | 256×256 |
+| 341 | [杨文辉](cards/mon571_a.md) | [mon571_a](inputs/monsters/mon571_a.png) | 256×256 |
+| 342 | [杨文辉](cards/mon571_b.md) | [mon571_b](inputs/monsters/mon571_b.png) | 256×256 |
+| 343 | [玉龙神、王龙神](cards/bpgm04.md) | [bpgm04](inputs/monsters/bpgm04.png) | 256×256 |
+| 344 | [朱天麟](cards/mon577.md) | [mon577](inputs/monsters/mon577.png) | 256×256 |
+| 345 | [朱天麟](cards/mon577_b.md) | [mon577_b](inputs/monsters/mon577_b.png) | 128×128 |
+| 346 | [韩毒龙](cards/mon314.md) | [mon314](inputs/monsters/mon314.png) | 256×256 |
+| 347 | [薛恶虎](cards/mon315.md) | [mon315](inputs/monsters/mon315.png) | 256×256 |
+| 348 | [妲己、旦己](cards/apgw03.md) | [apgw03](inputs/monsters/apgw03.png) | 128×128 |
+| 349 | [腾云飞廉、黑暗孔雀明王](cards/mon500a_01.md) | [mon500a_01](inputs/monsters/mon500a_01.png) | 512×512 |
+| 350 | [王魔](cards/mon519_01.md) | [mon519_01](inputs/monsters/mon519_01.png) | 256×256 |
+| 351 | [王魔](cards/mon519_02.md) | [mon519_02](inputs/monsters/mon519_02.png) | 256×256 |
+| 352 | [马方](cards/mon_npc031_a.md) | [mon_npc031_a](inputs/monsters/mon_npc031_a.png) | 256×256 |
+| 353 | [马方](cards/mon_npc031_b.md) | [mon_npc031_b](inputs/monsters/mon_npc031_b.png) | 256×256 |
+| 354 | [晁天](cards/mon508_a.md) | [mon508_a](inputs/monsters/mon508_a.png) | 256×256 |
+| 355 | [晁天](cards/mon508_b.md) | [mon508_b](inputs/monsters/mon508_b.png) | 256×256 |
+| 356 | [晁雷](cards/mon509_a.md) | [mon509_a](inputs/monsters/mon509_a.png) | 256×256 |
+| 357 | [晁雷](cards/mon509_b.md) | [mon509_b](inputs/monsters/mon509_b.png) | 256×256 |
+| 358 | [黄承乙](cards/mon322.md) | [mon322](inputs/monsters/mon322.png) | 256×256 |
+| 359 | [方相](cards/mon320.md) | [mon320](inputs/monsters/mon320.png) | 256×256 |
+| 360 | [蛇妖常昊](cards/mon501_a.md) | [mon501_a](inputs/monsters/mon501_a.png) | 256×256 |
+| 361 | [蛇妖常昊](cards/mon510_b.md) | [mon510_b](inputs/monsters/mon510_b.png) | 256×256 |
+| 362 | [李丙](cards/mon323.md) | [mon323](inputs/monsters/mon323.png) | 256×256 |
+| 363 | [邓九公](cards/mon003.md) | [mon003](inputs/monsters/mon003.png) | 256×256 |
+| 364 | [羊妖杨显](cards/mon511_a.md) | [mon511_a](inputs/monsters/mon511_a.png) | 256×256 |
+| 365 | [羊妖杨显](cards/mon511_b.md) | [mon511_b](inputs/monsters/mon511_b.png) | 256×256 |
+| 366 | [杨任](cards/npc513_a.md) | [npc513_a](inputs/monsters/npc513_a.png) | 256×256 |
+| 367 | [杨任](cards/npc513_b.md) | [npc513_b](inputs/monsters/npc513_b.png) | 256×256 |
+| 368 | [周信](cards/mon328.md) | [mon328](inputs/monsters/mon328.png) | 256×256 |
+| 369 | [姜氏](cards/mon514.md) | [mon514](inputs/monsters/mon514.png) | 256×256 |
+| 370 | [姜氏](cards/mon514_b.md) | [mon514_b](inputs/monsters/mon514_b.png) | 256×256 |
+| 371 | [蛇妖](cards/mon522.md) | [mon522](inputs/monsters/mon522.png) | 256×256 |
+| 372 | [蛇妖](cards/mon522_b.md) | [mon522_b](inputs/monsters/mon522_b.png) | 256×256 |
+| 373 | [蜈蚣精吴龙](cards/mon103_01.md) | [mon103_01](inputs/monsters/mon103_01.png) | 256×256 |
+| 374 | [蜈蚣精吴龙](cards/mon103_02.md) | [mon103_02](inputs/monsters/mon103_02.png) | 256×256 |
+| 375 | [黄龙真人](cards/mon518_01.md) | [mon518_01](inputs/monsters/mon518_01.png) | 256×256 |
+| 376 | [黄龙真人](cards/mon518_02.md) | [mon518_02](inputs/monsters/mon518_02.png) | 256×256 |
+| 377 | [孔雀大明王](cards/mon506_a.md) | [mon506_a](inputs/monsters/mon506_a.png) | 256×256 |
+| 378 | [孔雀大明王](cards/mon506_b.md) | [mon506_b](inputs/monsters/mon506_b.png) | 256×256 |
+| 379 | [李靖](cards/mon520_01.md) | [mon520_01](inputs/monsters/mon520_01.png) | 256×256 |
+| 380 | [李靖](cards/mon520_02.md) | [mon520_02](inputs/monsters/mon520_02.png) | 256×256 |
+| 381 | [九凤娘娘](cards/a_mj_wai_07.md) | [a_mj_wai_07](inputs/monsters/a_mj_wai_07.png) | 64×128 |
+| 382 | [九凤娘娘](cards/hj_f_h06_b.md) | [hj_f_h06_b](inputs/monsters/hj_f_h06_b.png) | 256×256 |
+| 383 | [九尾妖狐](cards/mon144_01.md) | [mon144_01](inputs/monsters/mon144_01.png) | 256×256 |
 
-## 怪物
+## NPC · 56 张
 
-| 任务 ID | 类型 | 输入尺寸 | 原图 |
+| 编号 | 任务卡 | PNG | 尺寸 |
 |---|---|---|---|
-| [mon0005a](cards/mon0005a.md) | 怪物 | 256 × 256 | [PNG](inputs/monsters/mon0005a.png) |
-| [mon0005b](cards/mon0005b.md) | 怪物 | 256 × 256 | [PNG](inputs/monsters/mon0005b.png) |
-| [mon001_a](cards/mon001_a.md) | 怪物 | 128 × 128 | [PNG](inputs/monsters/mon001_a.png) |
-| [mon001_b](cards/mon001_b.md) | 怪物 | 128 × 128 | [PNG](inputs/monsters/mon001_b.png) |
-| [mon001_d](cards/mon001_d.md) | 怪物 | 128 × 128 | [PNG](inputs/monsters/mon001_d.png) |
-| [mon002_a](cards/mon002_a.md) | 怪物 | 256 × 256 | [PNG](inputs/monsters/mon002_a.png) |
-| [mon002_b](cards/mon002_b.md) | 怪物 | 256 × 256 | [PNG](inputs/monsters/mon002_b.png) |
-| [mon002_boss](cards/mon002_boss.md) | 怪物 | 256 × 256 | [PNG](inputs/monsters/mon002_boss.png) |
-| [mon002_boss_b](cards/mon002_boss_b.md) | 怪物 | 256 × 256 | [PNG](inputs/monsters/mon002_boss_b.png) |
-| [mon002_c](cards/mon002_c.md) | 怪物 | 256 × 256 | [PNG](inputs/monsters/mon002_c.png) |
-| [mon003](cards/mon003.md) | 怪物 | 256 × 256 | [PNG](inputs/monsters/mon003.png) |
-| [mon003_a](cards/mon003_a.md) | 怪物 | 128 × 128 | [PNG](inputs/monsters/mon003_a.png) |
-| [mon003_b](cards/mon003_b.md) | 怪物 | 128 × 128 | [PNG](inputs/monsters/mon003_b.png) |
-| [mon003_c](cards/mon003_c.md) | 怪物 | 128 × 128 | [PNG](inputs/monsters/mon003_c.png) |
-| [mon003_d](cards/mon003_d.md) | 怪物 | 256 × 256 | [PNG](inputs/monsters/mon003_d.png) |
-| [mon004_a](cards/mon004_a.md) | 怪物 | 128 × 128 | [PNG](inputs/monsters/mon004_a.png) |
-| [mon004_c](cards/mon004_c.md) | 怪物 | 128 × 128 | [PNG](inputs/monsters/mon004_c.png) |
-| [mon005_a](cards/mon005_a.md) | 怪物 | 256 × 256 | [PNG](inputs/monsters/mon005_a.png) |
-| [mon005_b](cards/mon005_b.md) | 怪物 | 256 × 256 | [PNG](inputs/monsters/mon005_b.png) |
-| [mon005_boss](cards/mon005_boss.md) | 怪物 | 256 × 256 | [PNG](inputs/monsters/mon005_boss.png) |
-| [mon005_boss_b](cards/mon005_boss_b.md) | 怪物 | 256 × 256 | [PNG](inputs/monsters/mon005_boss_b.png) |
-| [mon005_c](cards/mon005_c.md) | 怪物 | 256 × 256 | [PNG](inputs/monsters/mon005_c.png) |
-| [mon005_d](cards/mon005_d.md) | 怪物 | 256 × 256 | [PNG](inputs/monsters/mon005_d.png) |
-| [mon006_a](cards/mon006_a.md) | 怪物 | 256 × 256 | [PNG](inputs/monsters/mon006_a.png) |
-| [mon006_b](cards/mon006_b.md) | 怪物 | 256 × 256 | [PNG](inputs/monsters/mon006_b.png) |
-| [mon006_c](cards/mon006_c.md) | 怪物 | 256 × 256 | [PNG](inputs/monsters/mon006_c.png) |
-| [mon006_d](cards/mon006_d.md) | 怪物 | 256 × 256 | [PNG](inputs/monsters/mon006_d.png) |
-| [mon006_e](cards/mon006_e.md) | 怪物 | 256 × 256 | [PNG](inputs/monsters/mon006_e.png) |
-| [mon006_f](cards/mon006_f.md) | 怪物 | 256 × 256 | [PNG](inputs/monsters/mon006_f.png) |
-| [mon007](cards/mon007.md) | 怪物 | 256 × 256 | [PNG](inputs/monsters/mon007.png) |
-| [mon007_b](cards/mon007_b.md) | 怪物 | 256 × 256 | [PNG](inputs/monsters/mon007_b.png) |
-| [mon007_boss](cards/mon007_boss.md) | 怪物 | 512 × 512 | [PNG](inputs/monsters/mon007_boss.png) |
-| [mon007_boss_b](cards/mon007_boss_b.md) | 怪物 | 256 × 256 | [PNG](inputs/monsters/mon007_boss_b.png) |
-| [mon008_a](cards/mon008_a.md) | 怪物 | 256 × 256 | [PNG](inputs/monsters/mon008_a.png) |
-| [mon008_b](cards/mon008_b.md) | 怪物 | 256 × 256 | [PNG](inputs/monsters/mon008_b.png) |
-| [mon008_c](cards/mon008_c.md) | 怪物 | 256 × 256 | [PNG](inputs/monsters/mon008_c.png) |
-| [mon008_d](cards/mon008_d.md) | 怪物 | 256 × 256 | [PNG](inputs/monsters/mon008_d.png) |
-| [mon008_e](cards/mon008_e.md) | 怪物 | 256 × 256 | [PNG](inputs/monsters/mon008_e.png) |
-| [mon009_a](cards/mon009_a.md) | 怪物 | 256 × 256 | [PNG](inputs/monsters/mon009_a.png) |
-| [mon009_b](cards/mon009_b.md) | 怪物 | 256 × 256 | [PNG](inputs/monsters/mon009_b.png) |
-| [mon009_boss](cards/mon009_boss.md) | 怪物 | 256 × 256 | [PNG](inputs/monsters/mon009_boss.png) |
-| [mon009_boss_b](cards/mon009_boss_b.md) | 怪物 | 256 × 256 | [PNG](inputs/monsters/mon009_boss_b.png) |
-| [mon009_c](cards/mon009_c.md) | 怪物 | 256 × 256 | [PNG](inputs/monsters/mon009_c.png) |
-| [mon009_d](cards/mon009_d.md) | 怪物 | 256 × 256 | [PNG](inputs/monsters/mon009_d.png) |
+| 002 | [宋异人](cards/npc007_a.md) | [npc007_a](inputs/npc/npc007_a.png) | 128×128 |
+| 005 | [周朝巡逻守卫、商朝巡逻守卫等](cards/npc008_a.md) | [npc008_a](inputs/npc/npc008_a.png) | 256×256 |
+| 010 | [五行蜍精、仙界蜍精等](cards/npc045.md) | [npc045](inputs/npc/npc045.png) | 256×256 |
+| 011 | [临潼关东门高守卫、临潼关北门高守卫等](cards/npc009_b.md) | [npc009_b](inputs/npc/npc009_b.png) | 256×256 |
+| 012 | [临潼关东门门童、临潼关北门门童等](cards/npc003a_b.md) | [npc003a_b](inputs/npc/npc003a_b.png) | 256×256 |
+| 014 | [临潼关东门门童、临潼关北门门童等](cards/npc003a_a.md) | [npc003a_a](inputs/npc/npc003a_a.png) | 256×256 |
+| 018 | [冀州驿官、十绝阵传送官（周）等](cards/npc012.md) | [npc012](inputs/npc/npc012.png) | 256×256 |
+| 019 | [幻境蜍精、蜍精等](cards/npc003b_c.md) | [npc003b_c](inputs/npc/npc003b_c.png) | 256×256 |
+| 021 | [周朝文吏、周朝文官等](cards/npc001_b.md) | [npc001_b](inputs/npc/npc001_b.png) | 256×256 |
+| 023 | [夫子蜍精、师傅登记管理员(周)等](cards/npc043.md) | [npc043](inputs/npc/npc043.png) | 256×256 |
+| 025 | [朝歌南门门童、朝歌西门门童等](cards/npc003a_c.md) | [npc003a_c](inputs/npc/npc003a_c.png) | 256×256 |
+| 026 | [拍卖管理员、石矶娘娘等](cards/npc015.md) | [npc015](inputs/npc/npc015.png) | 256×256 |
+| 027 | [接引道人、炼丹师等](cards/npc001_c.md) | [npc001_c](inputs/npc/npc001_c.png) | 256×256 |
+| 028 | [彻地夫人、打卡管理员](cards/npc014.md) | [npc014](inputs/npc/npc014.png) | 256×256 |
+| 029 | [云中子、多宝道人等](cards/npc001_d.md) | [npc001_d](inputs/npc/npc001_d.png) | 256×256 |
+| 030 | [狂战蜍精](cards/npc046.md) | [npc046](inputs/npc/npc046.png) | 256×256 |
+| 031 | [风舞蜍精](cards/npc047.md) | [npc047](inputs/npc/npc047.png) | 256×256 |
+| 032 | [神传蜍精](cards/npc048.md) | [npc048](inputs/npc/npc048.png) | 256×256 |
+| 033 | [邪灵蜍精](cards/npc049.md) | [npc049](inputs/npc/npc049.png) | 256×256 |
+| 034 | [幻境蜍精、蜍精](cards/npc003b_a.md) | [npc003b_a](inputs/npc/npc003b_a.png) | 256×256 |
+| 035 | [真封神点卡交易公证员、道具码管理员](cards/npc042.md) | [npc042](inputs/npc/npc042.png) | 256×256 |
+| 036 | [燃灯道人、罗宣等](cards/npc001_e.md) | [npc001_e](inputs/npc/npc001_e.png) | 256×256 |
+| 037 | [月朦胧、月玲珑等](cards/npc002_a.md) | [npc002_a](inputs/npc/npc002_a.png) | 256×256 |
+| 038 | [宋异真、采矿师等](cards/npc007_c.md) | [npc007_c](inputs/npc/npc007_c.png) | 128×128 |
+| 039 | [普贤真人、蓬莱岛游方术士](cards/npc001_a.md) | [npc001_a](inputs/npc/npc001_a.png) | 256×256 |
+| 040 | [西歧军政官、金吒](cards/npc004_a.md) | [npc004_a](inputs/npc/npc004_a.png) | 256×256 |
+| 041 | [朝歌军政官、殷洪](cards/npc005_a.md) | [npc005_a](inputs/npc/npc005_a.png) | 256×256 |
+| 042 | [宋异仙、采矿师](cards/npc007_b.md) | [npc007_b](inputs/npc/npc007_b.png) | 128×128 |
+| 043 | [宋异祖、铸造师](cards/npc007_d.md) | [npc007_d](inputs/npc/npc007_d.png) | 128×128 |
+| 058 | [周朝巡逻守卫、商朝巡逻守卫等](cards/npc009_a.md) | [npc009_a](inputs/npc/npc009_a.png) | 256×256 |
+| 059 | [临潼关东门矮守卫、临潼关北门矮守卫等](cards/npc008_b.md) | [npc008_b](inputs/npc/npc008_b.png) | 256×256 |
+| 060 | [太虚蜍精、太虚蜍精（周）等](cards/npc003b_d.md) | [npc003b_d](inputs/npc/npc003b_d.png) | 256×256 |
+| 064 | [幻境仙子、蓬莱仙子等](cards/npc002_b.md) | [npc002_b](inputs/npc/npc002_b.png) | 256×256 |
+| 065 | [临潼关总兵张凤、国战征兵督办(商)等](cards/npc013.md) | [npc013](inputs/npc/npc013.png) | 256×256 |
+| 069 | [仙界蜍精、蜍精](cards/npc003b_b.md) | [npc003b_b](inputs/npc/npc003b_b.png) | 256×256 |
+| 070 | [余元、吕岳等](cards/npc006.md) | [npc006](inputs/npc/npc006.png) | 128×128 |
+| 071 | [PK麒麟](cards/50e0358a.md) | [50e0358a](inputs/npc/50e0358a.png) | 512×512 |
+| 075 | [余化、彭遵](cards/npc041_b.md) | [npc041_b](inputs/npc/npc041_b.png) | 256×256 |
+| 076 | [战功狐狸](cards/6b461d9d.md) | [6b461d9d](inputs/npc/6b461d9d.png) | 512×512 |
+| 077 | [通天教主](cards/master_violet.md) | [master_violet](inputs/npc/master_violet.png) | 512×512 |
+| 078 | [黄天禄](cards/mon239_a.md) | [mon239_a](inputs/npc/mon239_a.png) | 256×256 |
+| 079 | [黄天祥](cards/mon239_b.md) | [mon239_b](inputs/npc/mon239_b.png) | 256×256 |
+| 080 | [邓秀](cards/npc003a_d.md) | [npc003a_d](inputs/npc/npc003a_d.png) | 256×256 |
+| 081 | [木吒](cards/npc004_b.md) | [npc004_b](inputs/npc/npc004_b.png) | 256×256 |
+| 082 | [殷郊](cards/npc005_b.md) | [npc005_b](inputs/npc/npc005_b.png) | 256×256 |
+| 083 | [宋异魔](cards/npc007_e.md) | [npc007_e](inputs/npc/npc007_e.png) | 128×128 |
+| 084 | [元始天尊](cards/npc010_a.md) | [npc010_a](inputs/npc/npc010_a.png) | 256×256 |
+| 085 | [元始天尊](cards/npc010_b.md) | [npc010_b](inputs/npc/npc010_b.png) | 256×256 |
+| 086 | [通天教主](cards/npc011_b.md) | [npc011_b](inputs/npc/npc011_b.png) | 256×256 |
+| 087 | [杨戬](cards/npc018_a.md) | [npc018_a](inputs/npc/npc018_a.png) | 256×256 |
+| 088 | [杨戬](cards/npc018_b.md) | [npc018_b](inputs/npc/npc018_b.png) | 256×256 |
+| 089 | [通天教主](cards/wfx_iw46.md) | [wfx_iw46](inputs/npc/wfx_iw46.png) | 512×512 |
+| 090 | [通天教主](cards/wfx_iw47.md) | [wfx_iw47](inputs/npc/wfx_iw47.png) | 512×512 |
+| 091 | [通天教主](cards/wfx_iw48.md) | [wfx_iw48](inputs/npc/wfx_iw48.png) | 512×512 |
+| 092 | [通天教主](cards/wfx_iw49.md) | [wfx_iw49](inputs/npc/wfx_iw49.png) | 512×512 |
+| 093 | [元始天尊](cards/wfx_iw55.md) | [wfx_iw55](inputs/npc/wfx_iw55.png) | 512×512 |
 
-## 兵器
+## 怪物与 NPC 共用 · 21 张
 
-| 任务 ID | 类型 | 输入尺寸 | 原图 |
+| 编号 | 任务卡 | PNG | 尺寸 |
 |---|---|---|---|
-| [a_weapon050](cards/a_weapon050.md) | 兵器 | 128 × 256 | [PNG](inputs/weapons/a_weapon050.png) |
-| [a_weapon064](cards/a_weapon064.md) | 兵器 | 128 × 128 | [PNG](inputs/weapons/a_weapon064.png) |
-| [a_weapon189](cards/a_weapon189.md) | 兵器 | 128 × 256 | [PNG](inputs/weapons/a_weapon189.png) |
-
-## 服饰
-
-| 任务 ID | 类型 | 输入尺寸 | 原图 |
-|---|---|---|---|
-| [a_wt_m_clo_01](cards/a_wt_m_clo_01.md) | 服饰 | 512 × 512 | [PNG](inputs/costumes/a_wt_m_clo_01.png) |
-| [a_wt_m_clo_02](cards/a_wt_m_clo_02.md) | 服饰 | 512 × 512 | [PNG](inputs/costumes/a_wt_m_clo_02.png) |
-| [a_wt_m_clo_03](cards/a_wt_m_clo_03.md) | 服饰 | 512 × 512 | [PNG](inputs/costumes/a_wt_m_clo_03.png) |
-| [a_wt_m_clo_04](cards/a_wt_m_clo_04.md) | 服饰 | 512 × 512 | [PNG](inputs/costumes/a_wt_m_clo_04.png) |
-| [a_wt_m_clo_05](cards/a_wt_m_clo_05.md) | 服饰 | 512 × 512 | [PNG](inputs/costumes/a_wt_m_clo_05.png) |
-| [a_wt_m_clo_06](cards/a_wt_m_clo_06.md) | 服饰 | 512 × 512 | [PNG](inputs/costumes/a_wt_m_clo_06.png) |
-| [a_wt_m_clo_07](cards/a_wt_m_clo_07.md) | 服饰 | 512 × 512 | [PNG](inputs/costumes/a_wt_m_clo_07.png) |
-| [a_wt_m_clo_08](cards/a_wt_m_clo_08.md) | 服饰 | 512 × 512 | [PNG](inputs/costumes/a_wt_m_clo_08.png) |
-| [a_wt_m_clo_09](cards/a_wt_m_clo_09.md) | 服饰 | 512 × 512 | [PNG](inputs/costumes/a_wt_m_clo_09.png) |
-
-## 西岐
-
-| 任务 ID | 类型 | 输入尺寸 | 原图 |
-|---|---|---|---|
-| [desert_default](cards/desert_default.md) | 西岐地表 | 512 × 256 | [PNG](inputs/city/desert_default.png) |
-| [desert_hot](cards/desert_hot.md) | 西岐地表 | 512 × 256 | [PNG](inputs/city/desert_hot.png) |
-| [desert_road](cards/desert_road.md) | 西岐地表 | 1024 × 512 | [PNG](inputs/city/desert_road.png) |
-| [desert_wet](cards/desert_wet.md) | 西岐地表 | 512 × 256 | [PNG](inputs/city/desert_wet.png) |
-| [sn002_006_001a](cards/sn002_006_001a.md) | 西岐城墙 | 512 × 512 | [PNG](inputs/city/sn002_006_001a.png) |
-| [sn002_006_001b](cards/sn002_006_001b.md) | 西岐城墙 | 512 × 512 | [PNG](inputs/city/sn002_006_001b.png) |
-| [sn002_006_001c](cards/sn002_006_001c.md) | 西岐城墙 | 512 × 512 | [PNG](inputs/city/sn002_006_001c.png) |
-| [sn002_006_001d](cards/sn002_006_001d.md) | 西岐城墙 | 512 × 512 | [PNG](inputs/city/sn002_006_001d.png) |
-| [sn002_006_001e](cards/sn002_006_001e.md) | 西岐城墙 | 512 × 512 | [PNG](inputs/city/sn002_006_001e.png) |
-| [sn002_add_house001a](cards/sn002_add_house001a.md) | 西岐建筑 | 512 × 512 | [PNG](inputs/city/sn002_add_house001a.png) |
-| [sn002_add_house002b](cards/sn002_add_house002b.md) | 西岐建筑 | 512 × 512 | [PNG](inputs/city/sn002_add_house002b.png) |
-| [sn002_add_house003_01](cards/sn002_add_house003_01.md) | 西岐建筑 | 512 × 512 | [PNG](inputs/city/sn002_add_house003_01.png) |
-
-## 野外
-
-| 任务 ID | 类型 | 输入尺寸 | 原图 |
-|---|---|---|---|
-| [cd001_012](cards/cd001_012.md) | 野外植被 | 256 × 256 | [PNG](inputs/wild/cd001_012.png) |
-| [cd001_007](cards/cd001_007.md) | 野外植被 | 256 × 256 | [PNG](inputs/wild/cd001_007.png) |
-| [cd001_008](cards/cd001_008.md) | 野外植被 | 256 × 256 | [PNG](inputs/wild/cd001_008.png) |
-| [cd003s](cards/cd003s.md) | 野外植被 | 128 × 128 | [PNG](inputs/wild/cd003s.png) |
-| [cd001_013](cards/cd001_013.md) | 野外植被 | 256 × 256 | [PNG](inputs/wild/cd001_013.png) |
-| [cd_add_stone](cards/cd_add_stone.md) | 山石 | 256 × 256 | [PNG](inputs/wild/cd_add_stone.png) |
-| [cd001_009](cards/cd001_009.md) | 山石 | 256 × 256 | [PNG](inputs/wild/cd001_009.png) |
-| [st_add_stone](cards/st_add_stone.md) | 山石 | 256 × 256 | [PNG](inputs/wild/st_add_stone.png) |
+| 004 | [白鹤童子、青云童子](cards/mon052_b.md) | [mon052_b](inputs/shared/mon052_b.png) | 256×256 |
+| 006 | [水火童子、碧霞童子](cards/mon052_a.md) | [mon052_a](inputs/shared/mon052_a.png) | 256×256 |
+| 007 | [临潼关二运粮官、临潼关先行官等](cards/npc037_b.md) | [npc037_b](inputs/shared/npc037_b.png) | 128×128 |
+| 008 | [临潼关三运粮官、朝歌三督粮官等](cards/npc036_a.md) | [npc036_a](inputs/shared/npc036_a.png) | 256×256 |
+| 009 | [临潼关三运粮官、朝歌三督粮官等](cards/npc036_b.md) | [npc036_b](inputs/shared/npc036_b.png) | 128×128 |
+| 013 | [临潼关佐军官、临潼关头运粮官等](cards/npc038_b.md) | [npc038_b](inputs/shared/npc038_b.png) | 128×128 |
+| 015 | [临潼关佐军官、临潼关头运粮官等](cards/npc038_a.md) | [npc038_a](inputs/shared/npc038_a.png) | 256×256 |
+| 016 | [汜水关佐军官、汜水关头运粮官等](cards/npc041.md) | [npc041](inputs/shared/npc041.png) | 256×256 |
+| 017 | [御林军（周）、汜水关二运粮官等](cards/npc040.md) | [npc040](inputs/shared/npc040.png) | 256×256 |
+| 020 | [山鬼、符咒翰赤](cards/mon008_d.md) | [mon008_d](inputs/shared/mon008_d.png) | 256×256 |
+| 022 | [汜水关三运粮官、西歧三督粮官等](cards/npc039.md) | [npc039](inputs/shared/npc039.png) | 256×256 |
+| 024 | [山鬼、甲胄翰赤](cards/mon008_e.md) | [mon008_e](inputs/shared/mon008_e.png) | 256×256 |
+| 061 | [河伯、灵精](cards/mon025_c.md) | [mon025_c](inputs/shared/mon025_c.png) | 256×256 |
+| 062 | [云霄娘娘、女娲娘娘等](cards/mon238_ab.md) | [mon238_ab](inputs/shared/mon238_ab.png) | 256×256 |
+| 063 | [云霄娘娘、女娲娘娘等](cards/mon238_ac.md) | [mon238_ac](inputs/shared/mon238_ac.png) | 256×256 |
+| 066 | [余达、卞金龙等](cards/mon235.md) | [mon235](inputs/shared/mon235.png) | 256×256 |
+| 067 | [余庆、吉立等](cards/npc038_c.md) | [npc038_c](inputs/shared/npc038_c.png) | 256×256 |
+| 068 | [云霄娘娘、女娲娘娘](cards/mon238_aa.md) | [mon238_aa](inputs/shared/mon238_aa.png) | 256×256 |
+| 072 | [木吒](cards/mon211_ba.md) | [mon211_ba](inputs/shared/mon211_ba.png) | 256×256 |
+| 073 | [黄天化](cards/mon216.md) | [mon216](inputs/shared/mon216.png) | 256×256 |
+| 074 | [黄天化](cards/mon216_a.md) | [mon216_a](inputs/shared/mon216_a.png) | 256×256 |
